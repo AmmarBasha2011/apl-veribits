@@ -1,0 +1,20 @@
+{
+  "name": "veribits",
+  "package": "veribits",
+  "version": "1.0.0",
+  "title": "مكتبة veribits — مكتبة veribits للغة APL للغة APL",
+  "description": "مكتبة veribits للغة APL. كلمات عربية للغة APL تلف حزمة veribits.",
+  "entry": "veribits_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "veribits"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "veribits"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-veribits"
+}
